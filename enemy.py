@@ -70,14 +70,11 @@ class Enemy(pygame.sprite.Sprite):
         
     
     def shoot(self):
-        pygame.mixer.init()
-        bang = pygame.mixer.Sound(r"bbc_gunfire---_07034223-[AudioTrimmer.com].mp3")
         if randint(0,1000) < 5 and self.ammo >= 1:
             missile = Missile(self.x,self.y,self.angle)
             missile.speed = 3
             self.missiles.add(missile)
             self.ammo -= 1
-            pygame.mixer.Sound.play(bang)
     
     
     def check_collide(self, bullet):
@@ -176,14 +173,11 @@ class Big_Enemy(pygame.sprite.Sprite):
             self.angle = phi *180/pi  
         
     def shoot(self):
-        pygame.mixer.init()
-        bang = pygame.mixer.Sound(r"bbc_gunfire---_07034223-[AudioTrimmer.com].mp3")
         if randint(0,600) < 10 and self.ammo >= 1:
             missile = Missile(self.x,self.y,self.angle)
             missile.speed = 2
             self.missiles.add(missile)
             self.ammo -= 1
-            pygame.mixer.Sound.play(bang)
     
     
     def check_collide(self, bullet):
@@ -281,14 +275,11 @@ class Biggest_Enemy(pygame.sprite.Sprite):
             self.angle = phi *180/pi  
         
     def shoot(self):
-        pygame.mixer.init()
-        bang = pygame.mixer.Sound(r"bbc_gunfire---_07034223-[AudioTrimmer.com].mp3")
         if randint(0,1000) < 10 and self.ammo >= 1:
             missile = Big_Miss(self.x,self.y,self.angle)
             missile.speed = 2
             self.missiles.add(missile)
             self.ammo -= 1
-            pygame.mixer.Sound.play(bang)
     
     
     def check_collide(self, bullet):
