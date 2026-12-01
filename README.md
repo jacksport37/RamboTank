@@ -2,6 +2,7 @@
 This is my game for EW200. THE final project.
 ## Description
 <img width="624" height="610" alt="image" src="https://github.com/user-attachments/assets/71d8f1ab-4370-477a-b23e-5a3669e1574b" />
+
 In this game, you are fighting off wave after wave of enemy tanks to survive as long as possible.
 
 ## How to Play
