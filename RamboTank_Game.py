@@ -315,7 +315,7 @@ pygame.mixer.music.unload()
 if quit_flag == 1:
     pygame.quit()
 
-pygame.mixer.music.load(r"03. The Imp's Song.mp3")
+pygame.mixer.music.load(r"02. At Doom's Gate.mp3")
 pygame.mixer.music.play(-1)
 #get bg
 bg = Background(SIZE,TS,tank)
@@ -550,7 +550,7 @@ if quit_flag == 1:
     pygame.quit()
     
     
-pygame.mixer.music.load(r"03. The Imp's Song.mp3")
+pygame.mixer.music.load(r"02. At Doom's Gate.mp3")
 pygame.mixer.music.play(-1)
 #get bg
 bg = Background(SIZE,TS,tank)
